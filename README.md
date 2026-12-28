@@ -25,7 +25,7 @@ The paper does not dispute, from within the Christian tradition, that salvation 
 
 ## Translations
 
-There are 41 translations. If one disagrees with the English, go by the English. The English version was revised on December 27, 2026, and the translations do not include those changes yet.
+There are 41 translations. If one disagrees with the English, go by the English.
 
 | Language | Text | Word |
 | --- | --- | --- |
