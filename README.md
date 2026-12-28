@@ -14,9 +14,9 @@ Mu Xu (许牧) and Claude (Anthropic)
 
 Christ commanded people to love God and to love their enemies. This paper asks whether only those who hold Christian doctrine can practice that command, or whether it can be recognized wherever people live it.
 
-It argues that the Gospels treat this practice as the mark of a disciple, and that Christ's exclusivity is about how clearly he states and lives the command, not about who is allowed to follow it. It reads the *Dao De Jing* as describing the same turn away from the self from another direction.
+It argues that the Gospels treat this practice as the mark of a disciple, and that Christ's exclusivity can be understood as an invitation rather than a boundary. It reads the *Dao De Jing* as describing the same turn away from the self from another direction.
 
-The paper does not dispute, from within the Christian tradition, that salvation comes through Christ. It says openly where it departs from traditional doctrine and invites disagreement.
+The paper does not dispute, from within the Christian tradition, that salvation comes through Christ. It says openly where it departs from traditional doctrine, and it welcomes conversation with people who see it differently. It isn't trying to rank traditions or win an argument.
 
 ## How to help
 
@@ -25,7 +25,7 @@ The paper does not dispute, from within the Christian tradition, that salvation 
 
 ## Translations
 
-There are 41 translations. If one disagrees with the English, go by the English. The English version had factual corrections on December 27, 2026, and the translations do not include them yet.
+There are 41 translations. If one disagrees with the English, go by the English. The English version was revised on December 27, 2026, and the translations do not include those changes yet.
 
 | Language | Text | Word |
 | --- | --- | --- |
